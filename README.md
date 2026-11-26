@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Nerf-Ivan&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Harvard-CS50x%20Graduate-CC0000?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50x Graduate" />
+  <img src="https://img.shields.io/badge/BSc Computer Science-Student%20-CC0000?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50x Graduate" />
   <img src="https://img.shields.io/badge/Status-Building%20Projects-00D4AA?style=for-the-badge" alt="Building Projects" />
   <img src="https://img.shields.io/badge/Open%20To-Opportunities-FF6B6B?style=for-the-badge" alt="Open to Work" />
 </p>
