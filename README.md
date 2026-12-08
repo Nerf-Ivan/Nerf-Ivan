@@ -171,11 +171,16 @@ Tech Stack:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
-Total Time: 0 secs
+Total Time: 52 mins
 
-No activity tracked
+JavaScript   22 mins               ██████████▓░░░░░░░░░░░░░░   43.24 %
+Text         19 mins               █████████░░░░░░░░░░░░░░░░   36.62 %
+JSON         4 mins                ██▒░░░░░░░░░░░░░░░░░░░░░░   09.52 %
+CSS          4 mins                ██▒░░░░░░░░░░░░░░░░░░░░░░   09.05 %
+HTML         0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.43 %
+Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
 ```
 
 <!--END_SECTION:waka-->
