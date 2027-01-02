@@ -171,15 +171,16 @@ Tech Stack:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 December 2026 - To: 30 December 2026
+From: 24 December 2026 - To: 31 December 2026
 
-Total Time: 1 hr 12 mins
+Total Time: 1 hr 23 mins
 
-CSS          32 mins               ███████████▒░░░░░░░░░░░░░   45.22 %
-JavaScript   21 mins               ███████▒░░░░░░░░░░░░░░░░░   29.48 %
-HTML         17 mins               ██████▒░░░░░░░░░░░░░░░░░░   24.72 %
-Python       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 %
-Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
+CSS          35 mins               ██████████▒░░░░░░░░░░░░░░   41.98 %
+JavaScript   29 mins               ████████▓░░░░░░░░░░░░░░░░   34.77 %
+HTML         17 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.28 %
+Markdown     1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.48 %
+Python       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
+Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
 ```
 
 <!--END_SECTION:waka-->
